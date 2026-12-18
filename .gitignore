@@ -1,0 +1,19 @@
+# Build artefacts
+build/
+*.o
+*.d
+*.out
+*.dSYM/
+/chipwright8
+
+# Development tooling
+compile_commands.json
+.cache/
+
+# ROMs
+*.ch8
+*.rom
+roms/
+
+# macOS
+.DS_Store
