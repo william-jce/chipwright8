@@ -13,3 +13,5 @@ typedef struct Chip8 {
   uint8_t registers[16];
   uint8_t keypad[16];
 } Chip8;
+
+void chip8_init(Chip8 *chip8);
